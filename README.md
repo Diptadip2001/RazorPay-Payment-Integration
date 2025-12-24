@@ -96,11 +96,6 @@ Frontend runs on `http://localhost:5173`.
 
 ---
 
-## 🎨 Screenshots
-(Add screenshots of your product page and success page here)
-
----
-
 ## 📜 License
 This project is licensed under the MIT License.
 
